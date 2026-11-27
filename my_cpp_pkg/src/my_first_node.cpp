@@ -3,9 +3,10 @@
 
 int main ( int argc, char**argv)
 { 
-    rclcpp::int(argc,argv);
-    auto node = std:: make_shared<rclcpp::Node>();
+    rclcpp::init(argc, argv);
+    auto node = std:: make_shared<rclcpp::Node>("cpp_test");
     RCLCPP_INFO (node-> get_logger(),"Hello w");
+    rclcpp::spin(node);
     rclcpp:: shutdown();
     return 0;
 

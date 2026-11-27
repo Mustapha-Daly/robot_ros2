@@ -23,3 +23,6 @@ def main(args=None):
 
 if __name__== '__main__':
     main()
+
+
+#rename a node at running time: ros2 run my_py_pkg py_node --ros-args -r __node:=abc
