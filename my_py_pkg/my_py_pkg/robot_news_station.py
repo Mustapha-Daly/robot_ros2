@@ -10,10 +10,11 @@ class RobotNewsStationNode(Node):
         self.publisher_=self.create_publisher(String, "robot_news", 10) #always type, name (starts with letter), and q size
         self.timer_ = self.create_timer(0.5, self.publish_news)
         self.get_logger().info("Robot news station has been started")
+
     def publish_news(self):
-        msg= String()
-        msg.data= "Hello"
-        self.publisher_.publish(msg)
+        msg= String() #creates empty msg
+        msg.data= "Hello" #fills it in
+        self.publisher_.publish(msg) #sends it to every subscriber
     
 
 
