@@ -12,7 +12,7 @@ class RobotNewsStationNode(Node):
         self.get_logger().info("Robot news station has been started")
 
     def publish_news(self):
-        msg= String() #creates empty msg
+        msg= String() #creates empty ms
         msg.data= "Hello" #fills it in
         self.publisher_.publish(msg) #sends it to every subscriber
     

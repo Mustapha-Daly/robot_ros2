@@ -15,5 +15,5 @@ def main(args=None):
     rclpy.spin(node)
     rclpy.shutdown()
 
-if __Name__ == "__main__" 
+if __name__ == "__main__":
     main()
