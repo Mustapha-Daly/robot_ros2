@@ -10,7 +10,11 @@ find_package(ament_cmake REQUIRED)
 
 find_package(rosidl_default_generators REQUIRED)
 rosidl_generate_interfaces(${PROJECT_NAME}
-  "msg/HardwaeStatus.msg" #always include the path to the new interface here 
+  "msg/HardwareStatus.msg" #always include the path to the new interface here 
+  "srv/ComputeRectangleArea.srv"
+  "msg/LedStateArray.msg"
+  "srv/SetLed.srv"
+
  )
 ament_export_dependencies(rosidl_default_runtime)
 
